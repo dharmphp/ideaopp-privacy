@@ -40,7 +40,7 @@ accounts. This policy covers everyone who uses IdeaOpp or connects an account to
     views, reach, likes and other reactions, comments, shares, reposts, quotes, saves and clicks, as each platform gives
     them), how those counts changed, and a small picture of each post (its first image, or a frame of its video).</li>
   <li><strong>AI generation:</strong> what you ask an AI service to make, what it made, what IdeaOpp found out about its
-    topic (the characters, series and facts it names), and the AI service keys you enter.</li>
+    topic (the characters, series and facts it names), and the AI service keys you enter (with the Cloudflare account ID a Cloudflare key is for).</li>
   <li><strong>AI templates:</strong> the instructions you write for text, pictures, videos, narration and music, your sample
     posts, and the sample pictures, videos and sounds you upload, with your confirmation that you may use them.</li>
   <li><strong>Autopilot, if you switch it on:</strong> the choices you confirmed (topics, accounts and times), and every post
@@ -109,10 +109,12 @@ use our access to it only to run and support IdeaOpp.</p>
 <h2>5. Who receives information</h2>
 <ul>
   <li><strong>The platforms you post to</strong> receive the posts you publish there, under their own policies.</li>
-  <li><strong>The AI services you use</strong> (Magic Hour, Pollinations, Stability AI, Google Gemini or Runway) receive
-    what you ask them to make, the topic and story it is about with what IdeaOpp found out about it, and the template you
-    use with it: its instructions and, where the service needs them, its sample posts, pictures, video frames or sounds.
-    They don't receive the access tokens of your social media accounts.</li>
+  <li><strong>The AI services you use</strong> (Magic Hour, Pollinations, Stability AI, Google Gemini, Cloudflare Workers AI
+    or Runway) receive what you ask them to make, the topic, story or post it is about with what IdeaOpp found out about it,
+    and the template you use with it: its instructions and, where the service needs them, its sample posts, pictures, video
+    frames or sounds. They don't receive the access tokens of your social media accounts. Videos made with IdeaOpp Motion
+    are made on IdeaOpp's own server from a picture: only the picture's description goes to the AI service that makes the
+    picture.</li>
   <li><strong>AniList and Wikipedia</strong> receive the names of the characters and series IdeaOpp looks up for a topic,
     and nothing about you.</li>
   <li><strong>Email alerts and webhooks</strong> go to the addresses you set up yourself.</li>
